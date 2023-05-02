@@ -10,11 +10,11 @@
 # *5.2 PUGH CHART*
 |OBJECTIVES| WEIGHTS| Buzz wire| Aurdino alarm | Buzzer|Sunrise alarm|
 |-------|-|----|----|----|----|
-|LIGHT WEIGHT| 7| ++| Datum| +| +|
-|PORTABLE| 9| +|Datum |+|+|
-|EASE OF USE| 6|- | Datum|--|+|
-|EFFICIENCY|5|+ | Datum|--|-|
-|SEMI_AUTOMATIC|8| +|  Datum| -| -|
+|Safety| 7| ++| Datum| +| +|
+|Ease of use| 9| +|Datum |+|+|
+|Portability| 6|- | Datum|--|+|
+|Use of standard parts|5|+ | Datum|--|-|
+|Cost|8| +|  Datum| -| -|
 |SCORE(+)| | 36| 0|16|22|
 |SCORE(-)|  |6|0|-30|13|
 |TOTAL| |30|0|-14|9|
