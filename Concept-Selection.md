@@ -27,6 +27,8 @@
 
 
 # *SELECTED DESIGN*
+![WhatsApp Image 2023-05-02 at 11 01 06 PM](https://user-images.githubusercontent.com/130532643/235757661-4cc80439-dee8-404f-a5b9-2b8ac117a7d4.jpeg)
+
 
 # *5.5 SUBSYSTEM LIST*
 |SI.NO| SUBSYSTEM|
