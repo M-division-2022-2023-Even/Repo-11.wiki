@@ -7,5 +7,5 @@ Pertinent information
 
 The values entered as alarm are stored in the EEPROM of the Arduino. These values are continuously compared with the present time.
 
-When the stored values and current value match, the buzzer for the alarm will be triggered. In order to stop the alarm, the next button is pressed.|https://www.instructables.com/Buzz-Wire-Alarm-Clock/     https://youtu.be/df2feszlDoA | 
+When the stored values and current value match, the buzzer for the alarm will be triggered. In order to stop the alarm, the next button is pressed.|https://www.electronicshub.org/arduino-alarm-clock//    https://youtu.be/oX2VDSIcaZg| 
 
