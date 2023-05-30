@@ -9,14 +9,22 @@
 ## 6.5 BILLS OF MATERIALS (BOM)
 |SL NO|PART NAME/DRAWING|NAME OF THE CONSUMABLE|SPECIFICATION|QTY|FABRICATION PROCESS IF NEEDED|DONE BY|
 |-----|-----------------|----------------------|-------------|---|-----------------------------|-------|
-|1|Base|Bread board||1|-|Srusti|
-|2|Buzz wire ||||1|-|Usha|
-|3|Buttons ||||3|-|Shreya|
-|4|Power supply ||||2|-|Pragathi|
-|5|Speaker||||1|-|Srusti|
-|6|Buzz hook||aluminium||1|- |Shreya|
-|7|LED|Glass|6|-|Usha|
-
+|1|Base|Arudino board||1|-|Srusti|
+|2|Resistors|--||1|-|Usha|
+|3|Power |Buttons||4|-|Shreya|
+|4|Buzzers|1|- |pragathi|
+|5|Wires|thin||15|Srusti|
+|6|Small links |Acrylic sheet||2|Laser cutting |Shridhar|
+|7|Concentic rod |Acrylic sheet||1|Laser cutting |Sugnyani|
+|8|Bolt |Zinc metal||6|-|Aditi|
+|9|Nut |Zinc metal||6|-|Shridhar|
+|10|DC motor |-||1|-|-|
+|11|Output tray |Foam board||1|-|Sayed|
+|12|Stamp |-||1|-|Shridhar|
+|13|IR sensor|-||2|-|-|
+|14|Red light|-||1|-|-|
+|15|Wires|-||20|-|-|
+|16|Ink pad|-||1|-|Aditi|
 ## 6.6 MECHANISMS AND RESOURCE SPECIFICATIONS
 ## 6.7 3D MODEL
 
