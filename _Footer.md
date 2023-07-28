@@ -1,2 +1,1 @@
-||TEAM -11||
-||MORNING ALARAM||
+Alone we can do so little, together we can do so much ..
